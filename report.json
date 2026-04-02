@@ -1,0 +1,207 @@
+{
+  "total": 40,
+  "passed": 40,
+  "failed": 0,
+  "results": [
+    {
+      "title": "A Light in the Attic",
+      "status": "PASS",
+      "savedPrice": "£51.77"
+    },
+    {
+      "title": "Tipping the Velvet",
+      "status": "PASS",
+      "savedPrice": "£53.74"
+    },
+    {
+      "title": "Soumission",
+      "status": "PASS",
+      "savedPrice": "£50.10"
+    },
+    {
+      "title": "Sharp Objects",
+      "status": "PASS",
+      "savedPrice": "£47.82"
+    },
+    {
+      "title": "Sapiens: A Brief History of Humankind",
+      "status": "PASS",
+      "savedPrice": "£54.23"
+    },
+    {
+      "title": "The Requiem Red",
+      "status": "PASS",
+      "savedPrice": "£22.65"
+    },
+    {
+      "title": "The Dirty Little Secrets of Getting Your Dream Job",
+      "status": "PASS",
+      "savedPrice": "£33.34"
+    },
+    {
+      "title": "The Coming Woman: A Novel Based on the Life of the Infamous Feminist, Victoria Woodhull",
+      "status": "PASS",
+      "savedPrice": "£17.93"
+    },
+    {
+      "title": "The Boys in the Boat: Nine Americans and Their Epic Quest for Gold at the 1936 Berlin Olympics",
+      "status": "PASS",
+      "savedPrice": "£22.60"
+    },
+    {
+      "title": "The Black Maria",
+      "status": "PASS",
+      "savedPrice": "£52.15"
+    },
+    {
+      "title": "Starving Hearts (Triangular Trade Trilogy, #1)",
+      "status": "PASS",
+      "savedPrice": "£13.99"
+    },
+    {
+      "title": "Shakespeare's Sonnets",
+      "status": "PASS",
+      "savedPrice": "£20.66"
+    },
+    {
+      "title": "Set Me Free",
+      "status": "PASS",
+      "savedPrice": "£17.46"
+    },
+    {
+      "title": "Scott Pilgrim's Precious Little Life (Scott Pilgrim #1)",
+      "status": "PASS",
+      "savedPrice": "£52.29"
+    },
+    {
+      "title": "Rip it Up and Start Again",
+      "status": "PASS",
+      "savedPrice": "£35.02"
+    },
+    {
+      "title": "Our Band Could Be Your Life: Scenes from the American Indie Underground, 1981-1991",
+      "status": "PASS",
+      "savedPrice": "£57.25"
+    },
+    {
+      "title": "Olio",
+      "status": "PASS",
+      "savedPrice": "£23.88"
+    },
+    {
+      "title": "Mesaerion: The Best Science Fiction Stories 1800-1849",
+      "status": "PASS",
+      "savedPrice": "£37.59"
+    },
+    {
+      "title": "Libertarianism for Beginners",
+      "status": "PASS",
+      "savedPrice": "£51.33"
+    },
+    {
+      "title": "It's Only the Himalayas",
+      "status": "PASS",
+      "savedPrice": "£45.17"
+    },
+    {
+      "title": "In Her Wake",
+      "status": "PASS",
+      "savedPrice": "£12.84"
+    },
+    {
+      "title": "How Music Works",
+      "status": "PASS",
+      "savedPrice": "£37.32"
+    },
+    {
+      "title": "Foolproof Preserving: A Guide to Small Batch Jams, Jellies, Pickles, Condiments, and More: A Foolproof Guide to Making Small Batch Jams, Jellies, Pickles, Condiments, and More",
+      "status": "PASS",
+      "savedPrice": "£30.52"
+    },
+    {
+      "title": "Chase Me (Paris Nights #2)",
+      "status": "PASS",
+      "savedPrice": "£25.27"
+    },
+    {
+      "title": "Black Dust",
+      "status": "PASS",
+      "savedPrice": "£34.53"
+    },
+    {
+      "title": "Birdsong: A Story in Pictures",
+      "status": "PASS",
+      "savedPrice": "£54.64"
+    },
+    {
+      "title": "America's Cradle of Quarterbacks: Western Pennsylvania's Football Factory from Johnny Unitas to Joe Montana",
+      "status": "PASS",
+      "savedPrice": "£22.50"
+    },
+    {
+      "title": "Aladdin and His Wonderful Lamp",
+      "status": "PASS",
+      "savedPrice": "£53.13"
+    },
+    {
+      "title": "Worlds Elsewhere: Journeys Around Shakespeare’s Globe",
+      "status": "PASS",
+      "savedPrice": "£40.30"
+    },
+    {
+      "title": "Wall and Piece",
+      "status": "PASS",
+      "savedPrice": "£44.18"
+    },
+    {
+      "title": "The Four Agreements: A Practical Guide to Personal Freedom",
+      "status": "PASS",
+      "savedPrice": "£17.66"
+    },
+    {
+      "title": "The Five Love Languages: How to Express Heartfelt Commitment to Your Mate",
+      "status": "PASS",
+      "savedPrice": "£31.05"
+    },
+    {
+      "title": "The Elephant Tree",
+      "status": "PASS",
+      "savedPrice": "£23.82"
+    },
+    {
+      "title": "The Bear and the Piano",
+      "status": "PASS",
+      "savedPrice": "£36.89"
+    },
+    {
+      "title": "Sophie's World",
+      "status": "PASS",
+      "savedPrice": "£15.94"
+    },
+    {
+      "title": "Penny Maybe",
+      "status": "PASS",
+      "savedPrice": "£33.29"
+    },
+    {
+      "title": "Maude (1883-1993):She Grew Up with the country",
+      "status": "PASS",
+      "savedPrice": "£18.02"
+    },
+    {
+      "title": "In a Dark, Dark Wood",
+      "status": "PASS",
+      "savedPrice": "£19.63"
+    },
+    {
+      "title": "Behind Closed Doors",
+      "status": "PASS",
+      "savedPrice": "£52.22"
+    },
+    {
+      "title": "You can't bury them all: Poems",
+      "status": "PASS",
+      "savedPrice": "£33.63"
+    }
+  ]
+}
